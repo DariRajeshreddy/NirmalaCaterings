@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #fffbeb;
+  --color-primary-100: #fef3c7;
+  --color-primary-200: #fde68a;
+  --color-primary-300: #fcd34d;
+  --color-primary-400: #fbbf24;
+  --color-primary-500: #f59e0b;
+  --color-primary-600: #d97706;  /* Deep Appetizing Orange */
+  --color-primary-700: #b45309;
+  --color-primary-800: #92400e;
+  --color-primary-900: #78350f;
+
+  --color-stone-900: #1c1917; /* Dark Charcoal */
+
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  cursor: none;
+  font-family: var(--font-sans);
+  background-color: var(--color-primary-50);
+  color: var(--color-stone-900);
+}
+
+html {
+  scroll-behavior: smooth;
+  cursor: none;
+}
+
+/* Hide native cursor only on devices with a real pointer (desktop/mouse) */
+@media (hover: hover) and (pointer: fine) {
+  *, *::before, *::after {
+    cursor: none !important;
+  }
+}
+
+/* On touch devices — restore native cursor so UI works normally */
+@media (hover: none) and (pointer: coarse) {
+  body, html, *, *::before, *::after {
+    cursor: auto !important;
+  }
+}
+
+
+/* ── 3D Perspective Utilities ── */
+.perspective-1000 { perspective: 1000px; }
+.preserve-3d { transform-style: preserve-3d; }
+
+/* ── Floating keyframe ── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotateX(0deg); }
+  50%       { transform: translateY(-12px) rotateX(3deg); }
+}
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* ── Shimmer sweep on cards ── */
+@keyframes shimmer {
+  0%   { transform: translateX(-100%) skewX(-15deg); }
+  100% { transform: translateX(200%) skewX(-15deg); }
+}
+.shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+  animation: shimmer 2.5s infinite;
+}
+
