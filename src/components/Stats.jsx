@@ -75,14 +75,14 @@ const Stats = () => {
     <section className="py-20 bg-stone-900 relative overflow-hidden">
       {/* Animated background grid */}
       <div className="absolute inset-0 opacity-10"
-        style={{ backgroundImage: 'linear-gradient(rgba(251,191,36,0.3) 1px,transparent 1px),linear-gradient(90deg,rgba(251,191,36,0.3) 1px,transparent 1px)', backgroundSize: '60px 60px' }}
+        style={{ backgroundImage: 'linear-gradient(rgba(212,175,55,0.3) 1px,transparent 1px),linear-gradient(90deg,rgba(212,175,55,0.3) 1px,transparent 1px)', backgroundSize: '60px 60px' }}
       />
       {/* Glow */}
       <motion.div
         animate={{ scale: [1, 1.2, 1], opacity: [0.2, 0.4, 0.2] }}
         transition={{ duration: 6, repeat: Infinity }}
         className="absolute inset-0 bg-radial-gradient pointer-events-none"
-        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(217,119,6,0.15) 0%, transparent 70%)' }}
+        style={{ background: 'radial-gradient(circle at 50% 50%, rgba(212,175,55,0.15) 0%, transparent 70%)' }}
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

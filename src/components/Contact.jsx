@@ -21,14 +21,14 @@ const Contact = () => {
     const { firstName, lastName, email, mobile, eventType, message } = formData;
 
     // Format the WhatsApp message
-    const whatsappMessage = `*New Inquiry for Sri Nirmala Caterings*%0a%0a` +
+    const whatsappMessage = `*New Inquiry for Nirmala Caterings*%0a%0a` +
       `*Name:* ${firstName} ${lastName}%0a` +
       `*Email:* ${email}%0a` +
       `*Mobile:* ${mobile}%0a` +
       `*Event Type:* ${eventType}%0a` +
       `*Message:* ${message}`;
 
-    const phoneNumber = '919440928164'; // Krishna Reddy's Phone
+    const phoneNumber = '919949914137'; // K.Ravindranath Reddy
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
 
     // Open WhatsApp in a new tab
@@ -36,7 +36,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-24 bg-primary-50 relative">
+    <section id="contact" className="py-24 bg-stone-900 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           // ... (rest of the code remains similar, but inputs need value and onChange)
@@ -45,18 +45,18 @@ const Contact = () => {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-stone-900 mb-4">Get In Touch</h2>
+          <h2 className="text-4xl font-bold text-white mb-4">Get In Touch</h2>
           <div className="w-24 h-1 bg-primary-500 mx-auto rounded-full mb-6"></div>
-          <p className="text-lg text-stone-600 max-w-2xl mx-auto">
-            Ready to plan your next big event? Contact Sri Nirmala Caterings today and let us take care of the rest.
+          <p className="text-lg text-stone-400 max-w-2xl mx-auto">
+            Ready to plan your next big event? Contact Nirmala Caterings today and let us take care of the rest.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-white rounded-3xl shadow-xl overflow-hidden border border-primary-100">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-stone-800 rounded-3xl shadow-xl overflow-hidden border border-stone-700">
 
           {/* Contact Information */}
-          <div className="bg-primary-900 text-white p-10 lg:p-12">
-            <h3 className="text-3xl font-bold mb-8">Contact Information</h3>
+          <div className="bg-primary-900 text-white p-6 sm:p-10 lg:p-12">
+            <h3 className="text-2xl sm:text-3xl font-bold mb-8">Contact Information</h3>
 
             <div className="space-y-8">
               <div className="flex items-start gap-4">
@@ -65,31 +65,34 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Our Location</h4>
-                  <p className="text-primary-50/80 leading-relaxed">
-                    Mallapur,<br />
-                    Hyderabad, Telangana,<br />
-                    Pincode 500076
+                  <p className="text-primary-50/80 leading-relaxed text-xs sm:text-base break-words">
+                    IsmailkhanGuda Rampally,<br />
+                    Hyderabad, Telangana
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="bg-primary-600/20 p-3 rounded-full">
-                  <Phone className="text-primary-400 w-6 h-6" />
+                <div className="bg-primary-600/20 p-3 rounded-full shrink-0">
+                  <Phone className="text-primary-400 w-5 h-5 md:w-6 md:h-6" />
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Phone Number</h4>
-                  <p className="text-primary-50/80">+91 9440928164</p>
+                  <p className="text-primary-50/80 text-sm sm:text-base">
+                    <a href="tel:+919949914137" className="hover:text-white transition-colors">+91 9949914137</a>
+                  </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="bg-primary-600/20 p-3 rounded-full">
-                  <Mail className="text-primary-400 w-6 h-6" />
+                <div className="bg-primary-600/20 p-3 rounded-full shrink-0">
+                  <Mail className="text-primary-400 w-5 h-5 md:w-6 md:h-6" />
                 </div>
                 <div>
                   <h4 className="font-bold text-lg mb-1">Email Address</h4>
-                  <p className="text-primary-50/80">krishnareddy89865@gmail.com</p>
+                  <p className="text-primary-50/80 text-[11px] sm:text-base break-all">
+                    <a href="mailto:kravindranathreddy365@gmail.com" className="hover:text-white transition-colors">kravindranathreddy365@gmail.com</a>
+                  </p>
                 </div>
               </div>
 
@@ -111,29 +114,29 @@ const Contact = () => {
           </div>
 
           <div className="p-10 lg:p-12">
-            <h3 className="text-2xl font-bold text-stone-900 mb-6">Send us a Message</h3>
+            <h3 className="text-2xl font-bold text-white mb-6">Send us a Message</h3>
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="firstName" className="block text-sm font-medium text-stone-700 mb-2">First Name</label>
+                  <label htmlFor="firstName" className="block text-sm font-medium text-stone-300 mb-2">First Name</label>
                   <input
                     type="text"
                     id="firstName"
                     value={formData.firstName}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white"
+                    className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700"
                     placeholder="John"
                     required
                   />
                 </div>
                 <div>
-                  <label htmlFor="lastName" className="block text-sm font-medium text-stone-700 mb-2">Last Name</label>
+                  <label htmlFor="lastName" className="block text-sm font-medium text-stone-300 mb-2">Last Name</label>
                   <input
                     type="text"
                     id="lastName"
                     value={formData.lastName}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white"
+                    className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700"
                     placeholder="Doe"
                     required
                   />
@@ -142,25 +145,25 @@ const Contact = () => {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="email" className="block text-sm font-medium text-stone-700 mb-2">Email Address</label>
+                  <label htmlFor="email" className="block text-sm font-medium text-stone-300 mb-2">Email Address</label>
                   <input
                     type="email"
                     id="email"
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white"
+                    className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700"
                     placeholder="john@example.com"
                     required
                   />
                 </div>
                 <div>
-                  <label htmlFor="mobile" className="block text-sm font-medium text-stone-700 mb-2">Mobile Number</label>
+                  <label htmlFor="mobile" className="block text-sm font-medium text-stone-300 mb-2">Mobile Number</label>
                   <input
                     type="tel"
                     id="mobile"
                     value={formData.mobile}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white"
+                    className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700"
                     placeholder="+91 98765 43210"
                     required
                   />
@@ -168,12 +171,12 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="eventType" className="block text-sm font-medium text-stone-700 mb-2">Event Type</label>
+                <label htmlFor="eventType" className="block text-sm font-medium text-stone-300 mb-2">Event Type</label>
                 <select
                   id="eventType"
                   value={formData.eventType}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white"
+                  className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700"
                 >
                   <option value="Wedding">Wedding</option>
                   <option value="Corporate Event">Corporate Event</option>
@@ -183,13 +186,13 @@ const Contact = () => {
               </div>
 
               <div>
-                <label htmlFor="message" className="block text-sm font-medium text-stone-700 mb-2">Your Message</label>
+                <label htmlFor="message" className="block text-sm font-medium text-stone-300 mb-2">Your Message</label>
                 <textarea
                   id="message"
                   rows="4"
                   value={formData.message}
                   onChange={handleChange}
-                  className="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-50 focus:bg-white resize-none"
+                  className="w-full px-4 py-3 rounded-lg border border-stone-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition-shadow bg-stone-700/50 text-white focus:bg-stone-700 resize-none"
                   placeholder="Tell us about your event..."
                   required
                 ></textarea>

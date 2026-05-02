@@ -14,7 +14,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed w-full z-50 bg-primary-50/80 backdrop-blur-md border-b border-primary-200">
+    <nav className="fixed w-full z-50 bg-stone-900/80 backdrop-blur-md border-b border-stone-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <motion.div
@@ -23,9 +23,14 @@ const Navbar = () => {
             className="flex items-center gap-2 cursor-pointer"
           >
             <UtensilsCrossed className="text-primary-600 w-8 h-8" />
-            <span className="font-bold text-2xl tracking-tight text-stone-900">
-              Sri Nirmala <span className="text-primary-600">Caterings</span>
-            </span>
+            <div className="flex flex-col">
+              <span className="font-bold text-2xl tracking-tight text-white leading-none">
+                Nirmala <span className="text-primary-600">Caterings</span>
+              </span>
+              <span className="text-[10px] font-bold text-primary-400/80 uppercase tracking-[0.2em] mt-1 ml-0.5">
+                Since 2001
+              </span>
+            </div>
           </motion.div>
 
           {/* Desktop Menu */}
@@ -37,7 +42,7 @@ const Navbar = () => {
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.1 }}
-                className="text-stone-700 hover:text-primary-600 font-medium transition-colors"
+                className="text-stone-300 hover:text-primary-600 font-medium transition-colors"
               >
                 {link.name}
               </motion.a>
@@ -55,7 +60,7 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <div className="md:hidden flex items-center">
-            <button onClick={() => setIsOpen(!isOpen)} className="text-stone-900 focus:outline-none">
+            <button onClick={() => setIsOpen(!isOpen)} className="text-white focus:outline-none">
               {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
@@ -67,7 +72,7 @@ const Navbar = () => {
         <motion.div
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: 'auto' }}
-          className="md:hidden bg-primary-50 border-b border-primary-200"
+          className="md:hidden bg-stone-900 border-b border-stone-800"
         >
           <div className="px-4 pt-2 pb-6 space-y-2 text-center">
             {links.map((link) => (
@@ -75,7 +80,7 @@ const Navbar = () => {
                 key={link.name}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="block px-3 py-2 text-stone-700 hover:text-primary-600 font-medium"
+                className="block px-3 py-2 text-stone-300 hover:text-primary-600 font-medium"
               >
                 {link.name}
               </a>

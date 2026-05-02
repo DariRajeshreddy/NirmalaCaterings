@@ -7,12 +7,9 @@ import Menu from './components/Menu';
 import About from './components/About';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import CustomCursor from './components/CustomCursor';
-
 function App() {
   return (
     <div className="min-h-screen bg-primary-50 text-stone-900 font-sans">
-      <CustomCursor />
       <Navbar />
       <Hero />
       <Services />

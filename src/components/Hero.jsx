@@ -99,8 +99,8 @@ const Hero = () => {
     visible: { opacity: 1, transition: { staggerChildren: 0.2, delayChildren: 0.2 } },
   };
   const itemVariants = {
-    hidden: { opacity: 0, y: 50, rotateX: 20 },
-    visible: { opacity: 1, y: 0, rotateX: 0, transition: { type: 'spring', damping: 14, stiffness: 55 } },
+    hidden: { opacity: 0, y: 30, scale: 0.95 },
+    visible: { opacity: 1, y: 0, scale: 1, transition: { duration: 1.2, ease: [0.16, 1, 0.3, 1] } },
   };
 
   return (
@@ -138,23 +138,23 @@ const Hero = () => {
             className="hidden sm:inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 text-white/90 text-xs sm:text-sm font-medium px-4 py-2 rounded-full mb-4 sm:mb-6"
           >
             <span className="w-2 h-2 bg-primary-400 rounded-full animate-pulse"></span>
-            25+ Years of Culinary Excellence in Hyderabad
+            Premium Culinary Experiences in Hyderabad
           </motion.div>
 
           {/* Heading */}
           <motion.div variants={itemVariants} animate={{ y: [0, -10, 0] }} transition={{ y: { duration: 4.5, repeat: Infinity, ease: 'easeInOut' } }}>
             <h1 className="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white mb-4 sm:mb-6 leading-tight drop-shadow-2xl">
-              Exquisite Tastes by
+              Authentic Flavors,
               <br />
-              <span className="text-primary-400 drop-shadow-[0_0_30px_rgba(251,191,36,0.5)]">
-                Sri Nirmala Caterings
+              <span className="text-primary-400 drop-shadow-[0_0_30px_rgba(212,175,55,0.5)]">
+                Beautiful Memories
               </span>
             </h1>
           </motion.div>
 
           {/* Tagline */}
-          <motion.p variants={itemVariants} className="text-base sm:text-xl md:text-2xl text-stone-200 mb-8 drop-shadow-md max-w-xl mx-auto px-2">
-            Elevating your special moments with unforgettable culinary experiences.
+          <motion.p variants={itemVariants} className="text-base sm:text-xl md:text-2xl text-stone-300 mb-8 drop-shadow-md max-w-2xl mx-auto px-2 font-light">
+            Nirmala Caterings brings 25 years of rich Hyderabadi tradition and pure passion to your special occasions.
           </motion.p>
 
           {/* Floating Buttons */}
@@ -167,7 +167,7 @@ const Hero = () => {
                 whileHover={{ scale: 1.08, boxShadow: '0 25px 40px rgba(217,119,6,0.6)' }}
                 whileTap={{ scale: 0.95 }}
                 href="#menu"
-                className="relative flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-4 bg-primary-500 text-white font-bold rounded-full text-base sm:text-lg shadow-[0_0_25px_rgba(217,119,6,0.5)] hover:bg-primary-400 transition-colors"
+                className="relative flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-4 bg-primary-500 text-white font-bold rounded-full text-base sm:text-lg shadow-[0_0_25px_rgba(212,175,55,0.5)] hover:bg-primary-400 transition-colors"
               >
                 Explore Our Menu <ArrowRight className="w-5 h-5" />
               </motion.a>

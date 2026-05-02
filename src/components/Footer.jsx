@@ -12,7 +12,7 @@ const Footer = () => {
             <div className="flex items-center gap-2 mb-4">
               <UtensilsCrossed className="text-primary-500 w-8 h-8" />
               <span className="font-bold text-2xl text-white tracking-tight">
-                Sri Nirmala <span className="text-primary-500">Caterings</span>
+                Nirmala <span className="text-primary-500">Caterings</span>
               </span>
             </div>
             <p className="text-stone-400 mb-6 leading-relaxed">
@@ -69,7 +69,7 @@ const Footer = () => {
 
         <div className="border-t border-stone-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-stone-500 text-sm">
-            &copy; {new Date().getFullYear()} Sri Nirmala Caterings. All rights reserved.
+            &copy; {new Date().getFullYear()} Nirmala Caterings. All rights reserved.
           </p>
           <div className="flex gap-4 text-sm text-stone-500">
             <a href="#" className="hover:text-stone-300">Privacy Policy</a>
